@@ -28,8 +28,11 @@ jobs:
           from pathlib import Path
           import re
 
-          for file in Path("dist").glob("*.svg"):
-              file.chmod(0o644)
+          source = Path("dist")
+          target = Path("cleaned")
+          target.mkdir(exist_ok=True)
+
+          for file in source.glob("*.svg"):
               svg = file.read_text()
 
               svg, count = re.subn(
@@ -38,14 +41,15 @@ jobs:
                   svg
               )
 
-              file.write_text(svg)
-              print(f"{file}: removed {count} bar(s)")
+              (target / file.name).write_text(svg)
+
+              print(f"{file.name}: removed {count} element(s)")
           PY
 
       - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: cleaned
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
