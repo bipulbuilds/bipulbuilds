@@ -29,12 +29,15 @@ jobs:
           import re
 
           for file in Path("dist").glob("*.svg"):
+              file.chmod(0o644)
               svg = file.read_text()
+
               svg, count = re.subn(
                   r'<rect class="u u0"[^>]*/>',
                   '',
                   svg
               )
+
               file.write_text(svg)
               print(f"{file}: removed {count} bar(s)")
           PY
