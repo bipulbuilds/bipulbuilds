@@ -1,3 +1,4 @@
+
 name: Generate Contribution Snake
 
 on:
@@ -20,6 +21,23 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Remove Green Horizontal Bar
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+
+          for file in Path("dist").glob("*.svg"):
+              svg = file.read_text()
+              svg, count = re.subn(
+                  r'<rect class="u u0"[^>]*/>',
+                  '',
+                  svg
+              )
+              file.write_text(svg)
+              print(f"{file}: removed {count} bar(s)")
+          PY
 
       - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
