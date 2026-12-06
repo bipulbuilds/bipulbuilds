@@ -71,35 +71,55 @@ I'm a student passionate about technology, computer applications and continuous 
 
 ---
 
-## 🌟 Featured Project
+<h2 align="center">🌟 Featured Project</h2>
 
 <div align="center">
 
 <a href="https://github.com/bipulbuilds/excelora-website">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bipulbuilds&repo=excelora-website&theme=tokyonight&hide_border=true" width="80%" alt="Excelora repository card" />
+  <img src="https://img.shields.io/badge/EXCELORA-Explore_Project-2563EB?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-### 📊 Excelora
+<p><b>📊 Excelora – Excel & Office Services</b></p>
 
-**Excel & Office Services Project**
-
+<p>
 A project focused on Microsoft Excel, office productivity and professional digital services.
+</p>
 
-🌐 **[Visit Excelora Website](https://bipulbuilds.github.io/excelora-website/)**
+<a href="https://bipulbuilds.github.io/excelora-website/">
+  <img src="https://img.shields.io/badge/LIVE_WEBSITE-Visit_Excelora-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://github.com/bipulbuilds/excelora-website">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-View_on_GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/github/stars/bipulbuilds/excelora-website?style=for-the-badge&label=Excelora%20Stars" />
+<img src="https://img.shields.io/github/last-commit/bipulbuilds/excelora-website?style=for-the-badge&label=Last%20Update" />
 
 </div>
 
 ---
 
-## 📈 GitHub Statistics
+<h2 align="center">📈 GitHub Statistics</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bipulbuilds&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<p>
+  <img src="https://img.shields.io/github/followers/bipulbuilds?style=for-the-badge&logo=github&label=Followers&color=2563EB" />
+  <img src="https://img.shields.io/github/stars/bipulbuilds/excelora-website?style=for-the-badge&logo=github&label=Excelora%20Stars&color=0891B2" />
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bipulbuilds&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<h3>🔥 Contribution Streak</h3>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=bipulbuilds&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<p>
+  <a href="https://github.com/bipulbuilds?tab=repositories">
+    <img src="https://img.shields.io/badge/View-All%20Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 </div>
 
